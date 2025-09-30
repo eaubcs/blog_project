@@ -1,0 +1,175 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us - Blog{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Breadcrumb -->
+    <nav class="flex mb-8" aria-label="Breadcrumb">
+        <ol class="inline-flex items-center space-x-1 md:space-x-3">
+            <li class="inline-flex items-center">
+                <a href="{% url 'core:post_list' %}" class="inline-flex items-center text-sm font-medium text-gray-700 hover:text-primary-600">
+                    <i class="fas fa-home mr-2"></i>Home
+                </a>
+            </li>
+            <li aria-current="page">
+                <div class="flex items-center">
+                    <i class="fas fa-chevron-right text-gray-400 mx-2"></i>
+                    <span class="text-sm font-medium text-gray-500">About</span>
+                </div>
+            </li>
+        </ol>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-r from-primary-600 to-primary-700 rounded-lg text-white p-8 mb-12">
+        <div class="text-center">
+            <h1 class="text-4xl font-bold mb-4">About Our Blog</h1>
+            <p class="text-xl text-primary-100">Sharing knowledge, insights, and stories with the world</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+        <div class="prose prose-lg max-w-none">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6">Welcome to Our Blog</h2>
+            
+            <p class="text-gray-700 leading-relaxed mb-6">
+                Welcome to our blog, a place where ideas come to life and knowledge is shared freely. 
+                We are passionate about creating content that informs, inspires, and engages our readers 
+                from all walks of life.
+            </p>
+
+            <h3 class="text-xl font-semibold text-gray-900 mb-4">Our Mission</h3>
+            <p class="text-gray-700 leading-relaxed mb-6">
+                Our mission is to provide high-quality, well-researched content that helps our readers 
+                learn, grow, and stay informed about the topics that matter most. We believe in the power 
+                of storytelling and the importance of sharing diverse perspectives.
+            </p>
+
+            <h3 class="text-xl font-semibold text-gray-900 mb-4">What We Write About</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-3">
+                        <i class="fas fa-code text-primary-600 text-xl mr-3"></i>
+                        <h4 class="font-semibold text-gray-900">Technology</h4>
+                    </div>
+                    <p class="text-gray-600 text-sm">
+                        Latest trends in web development, programming tutorials, and tech industry insights.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-3">
+                        <i class="fas fa-lightbulb text-primary-600 text-xl mr-3"></i>
+                        <h4 class="font-semibold text-gray-900">Innovation</h4>
+                    </div>
+                    <p class="text-gray-600 text-sm">
+                        Creative solutions, innovative thinking, and breakthrough ideas that shape the future.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-3">
+                        <i class="fas fa-users text-primary-600 text-xl mr-3"></i>
+                        <h4 class="font-semibold text-gray-900">Community</h4>
+                    </div>
+                    <p class="text-gray-600 text-sm">
+                        Building connections, sharing experiences, and fostering meaningful discussions.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-3">
+                        <i class="fas fa-graduation-cap text-primary-600 text-xl mr-3"></i>
+                        <h4 class="font-semibold text-gray-900">Learning</h4>
+                    </div>
+                    <p class="text-gray-600 text-sm">
+                        Educational content, tutorials, and resources to help you grow and develop new skills.
+                    </p>
+                </div>
+            </div>
+
+            <h3 class="text-xl font-semibold text-gray-900 mb-4">Our Values</h3>
+            <ul class="space-y-3 mb-6">
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                    <span class="text-gray-700"><strong>Quality:</strong> We strive for excellence in every piece of content we publish.</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                    <span class="text-gray-700"><strong>Authenticity:</strong> We believe in honest, genuine content that reflects real experiences.</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                    <span class="text-gray-700"><strong>Accessibility:</strong> Knowledge should be available to everyone, regardless of background.</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                    <span class="text-gray-700"><strong>Community:</strong> We value the diverse perspectives and contributions of our readers.</span>
+                </li>
+            </ul>
+
+            <h3 class="text-xl font-semibold text-gray-900 mb-4">Join Our Community</h3>
+            <p class="text-gray-700 leading-relaxed mb-6">
+                We encourage active participation from our readers. Feel free to leave comments, share your thoughts, 
+                and engage in meaningful discussions. Your feedback and perspectives help make our content better 
+                and our community stronger.
+            </p>
+
+            <div class="bg-primary-50 border border-primary-200 rounded-lg p-6">
+                <div class="flex items-center mb-3">
+                    <i class="fas fa-envelope text-primary-600 text-xl mr-3"></i>
+                    <h4 class="font-semibold text-primary-800">Stay Connected</h4>
+                </div>
+                <p class="text-primary-700 mb-4">
+                    Subscribe to our newsletter to get the latest posts delivered directly to your inbox, 
+                    and never miss out on new content.
+                </p>
+                <a href="{% url 'core:post_list' %}#newsletter" class="inline-flex items-center px-4 py-2 bg-primary-600 text-white rounded-md hover:bg-primary-700 transition-colors">
+                    <i class="fas fa-paper-plane mr-2"></i>Subscribe Now
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Team Section (Optional) -->
+    <div class="bg-white rounded-lg shadow-lg p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-8 text-center">Meet Our Team</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="text-center">
+                <div class="w-24 h-24 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-user text-primary-600 text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-gray-900 mb-2">Blog Administrator</h3>
+                <p class="text-gray-600 text-sm mb-3">Content Creator & Editor</p>
+                <p class="text-gray-500 text-sm">
+                    Passionate about sharing knowledge and creating engaging content for our community.
+                </p>
+            </div>
+            
+            <div class="text-center">
+                <div class="w-24 h-24 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-pen text-primary-600 text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-gray-900 mb-2">Contributing Writers</h3>
+                <p class="text-gray-600 text-sm mb-3">Guest Authors & Contributors</p>
+                <p class="text-gray-500 text-sm">
+                    Diverse voices from various backgrounds bringing unique perspectives to our blog.
+                </p>
+            </div>
+            
+            <div class="text-center">
+                <div class="w-24 h-24 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-users text-primary-600 text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-gray-900 mb-2">Our Community</h3>
+                <p class="text-gray-600 text-sm mb-3">Readers & Commenters</p>
+                <p class="text-gray-500 text-sm">
+                    The heart of our blog - engaged readers who share, comment, and contribute to discussions.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
